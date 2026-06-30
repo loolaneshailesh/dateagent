@@ -10,7 +10,7 @@ llm_with_tools = ChatGroq(api_key=GROQ_API_KEY, model=MODEL_NAME, temperature=0)
 
 
 def llm_call(state: MessagesState):
-    """LLM decides whether to call a tool or not"""
+    """LLM will decides whether to call a tool or not"""
     return {
         "messages": [
             llm_with_tools.invoke(
